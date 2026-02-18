@@ -1,0 +1,234 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f3ef;
+    color: #2c2c2c;
+    line-height: 1.6;
+}
+
+/* =========================
+   COLOR THEME
+========================= */
+:root {
+    --coffee-dark: #3e2723;
+    --coffee-medium: #5d4037;
+    --coffee-light: #efebe9;
+    --coffee-accent: #d7a86e;
+    --card-bg: #ffffff;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.custom-navbar {
+    background: linear-gradient(90deg, var(--coffee-dark), var(--coffee-medium));
+    padding: 15px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.custom-navbar .navbar-brand {
+    color: var(--coffee-accent);
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.custom-navbar .navbar-brand:hover {
+    color: #fff;
+}
+
+.custom-navbar .nav-link {
+    color: #ffffff;
+    margin-left: 20px;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.custom-navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: var(--coffee-accent);
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover::after {
+    width: 100%;
+}
+
+.custom-navbar .nav-link:hover {
+    color: var(--coffee-accent);
+}
+
+
+/* Navbar toggler */
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(62,39,35,0.75),
+        rgba(62,39,35,0.75)
+    ),
+    url("img/ChatGPT\ Image\ Oct\ 5\,\ 2025\,\ 11_52_07\ PM.png") center/cover no-repeat;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+    background: linear-gradient(
+        rgba(62, 39, 35, 0.167),
+        rgba(62, 39, 35, 0.314)
+    ),
+    url("img/ChatGPT\ Image\ Oct\ 5\,\ 2025\,\ 11_52_07\ PM.png") center/cover no-repeat;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin: 15px 0;
+}
+
+.hero .btn {
+    background: var(--coffee-accent);
+    color: var(--coffee-dark);
+    padding: 12px 30px;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.hero .btn:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   MENU SECTION
+========================= */
+.menu {
+    padding: 60px 0;
+    background: var(--coffee-light);
+}
+
+.menu h2 {
+    color: var(--coffee-dark);
+    letter-spacing: 1px;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: var(--card-bg);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-weight: 600;
+    color: var(--coffee-dark);
+}
+
+.card-text {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.card .btn-warning {
+    background: var(--coffee-accent);
+    border: none;
+    color: var(--coffee-dark);
+    font-weight: 600;
+    width: 95%;
+}
+
+.card .btn-warning:hover {
+    background: var(--coffee-dark);
+    color: #fff;
+}
+
+/* =========================
+   MODAL
+========================= */
+.modal-content {
+    border-radius: 12px;
+}
+
+.modal-header {
+    background: var(--coffee-dark);
+    color: #fff;
+}
+
+.modal-footer .btn-primary {
+    background: var(--coffee-accent);
+    border: none;
+    color: var(--coffee-dark);
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background: var(--coffee-dark);
+    color: #f5f5f5;
+    padding: 20px 0;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .custom-navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+}
